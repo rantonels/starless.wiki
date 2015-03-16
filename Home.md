@@ -2,7 +2,13 @@
 
 ## Dependencies
 
-python, numpy, scipy
+python, numpy, scipy, PIL.
+
+This should be enough for Debian/Ubuntu:
+
+```bash
+$ sudo apt-get install python-numpy python-scipy python-pil
+```
 
 ## Textures
 
